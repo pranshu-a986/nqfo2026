@@ -83,8 +83,6 @@ Schema:
 ## Usage
 
 ```bash
-git clone https://github.com/<your-username>/nqfo-iv-surface.git
-cd nqfo-iv-surface
 pip install -r requirements.txt
 python solution.py
 ```
